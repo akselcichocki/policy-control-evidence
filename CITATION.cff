@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite it as below."
+title: "Policy → Control → Evidence: An Open Framework for AI Governance That Survives Production"
+authors:
+  - family-names: Cichocki
+    given-names: Jan
+    affiliation: Cichocki Advisory
+date-released: 2026-05-11
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/cichocki-advisory/policy-control-evidence"
+url: "https://www.cichocki.com"
+abstract: |
+  An open framework for AI governance that bridges board policy, runtime
+  controls, and audit evidence through a single trace_id. Includes templates,
+  JSON schemas, framework crosswalks (NIST AI RMF, ISO/IEC 42001, EU AI Act,
+  SOC 2), and worked examples.
+keywords:
+  - AI governance
+  - AI risk management
+  - NIST AI RMF
+  - ISO/IEC 42001
+  - EU AI Act
+  - SOC 2
+  - audit evidence
+  - trace_id
